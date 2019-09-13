@@ -97,3 +97,4 @@ $ echo "foo.bar 1 `date +%s`" | nc localhost 2003
 ```
 
 - Go to the Grafana datasource
+
