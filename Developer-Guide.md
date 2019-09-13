@@ -83,6 +83,6 @@ _Note that it is recommended that you allocate enough memory for the Docker engi
 
 # 2. Run application at Intellij
 
-Graphene project was composed by Spring framework and Gradle tools.
-The main entry point is two parts which are graphene reader and writer.
+Graphene project was composed by Spring framework and Gradle tools.  
+The main entry point is two parts which are graphene reader and writer.  
 
