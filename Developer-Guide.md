@@ -12,9 +12,11 @@ We will set up the environment for developing Graphene application in the follow
 
 First, Set up the infrastructure for developing and testing:
 
-`$ git clone https://github.com/Dark0096/graphene`  
-`$ cd graphene`  
-`$ docker-compose up -d`
+```console
+$ git clone https://github.com/Dark0096/graphene
+$ cd graphene
+$ docker-compose up -d
+```
 
 Second, Create Elasticsearch index for the metric key.
 
