@@ -54,7 +54,7 @@ Third, Create Cassandra keyspace and table for metric data.
 ```console
 $ docker exec -it cassandra /bin/bash
 $ cqlsh  
-$ CREATE KEYSPACE metric WITH replication = {'class': 'NetworkTopologyStrategy', 'ap-northeast-2': '1'} AND durable_writes = true;
+$ CREATE KEYSPACE metric WITH REPLICATION = { 'class' : 'SimpleStrategy', 'replication_factor' : 1 };
 $ CREATE TABLE metric.metric (
   period int,
   rollup int,
