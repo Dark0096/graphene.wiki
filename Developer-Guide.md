@@ -97,4 +97,4 @@ $ echo "foo.bar 1 `date +%s`" | nc localhost 2003
 ```
 
 - Go to the Grafana datasource
-https://github.com/Dark0096/graphene/blob/master/docs/image/Datasource%20Settings.png
+![Datasource Settings Image](https://github.com/Dark0096/graphene/blob/master/docs/image/Datasource%20Settings.png)
