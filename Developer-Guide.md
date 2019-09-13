@@ -19,7 +19,7 @@ First, Set up the infrastructure for developing and testing:
 Second, Create Elasticsearch index for the metric key.
 
 ```json
-curl -XPUT 'http://localhost:9200/metric' -d '{
+$ curl -XPUT 'http://localhost:9200/metric' -d '{
   "mappings": {
     "path": {
       "properties": {
