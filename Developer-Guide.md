@@ -1,7 +1,7 @@
 # Overview
 
 This page explains a developer to set up a graphene project for contributing.  
-Firstly, if you want to understand graphene [go to the graphene concepts page](go to the graphene concepts page).
+Firstly, if you want to understand graphene [go to the graphene concepts page](https://www.google.com).
 
 We will set up the environment for developing Graphene application in the following order.
 
