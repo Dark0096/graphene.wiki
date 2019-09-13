@@ -96,5 +96,5 @@ The main entry point is two parts which are graphene reader and writer.
 $ echo "foo.bar 1 `date +%s`" | nc localhost 2003
 ```
 
-- Go to the Grafana datasource
+- Go to the Grafana datasource setting screen ( Please use browser access mode )
 ![Datasource Settings Image](https://github.com/Dark0096/graphene/blob/master/docs/image/Datasource%20Settings.png)
