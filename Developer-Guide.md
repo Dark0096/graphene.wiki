@@ -79,4 +79,7 @@ $ CREATE TABLE metric.metric (
   compression={'sstable_compression': 'LZ4Compressor'};
 ```
 
+Note that:
+_It is recommended that you allocate enough memory for the Docker engine._
+
 # 2. Run application at Intellij
