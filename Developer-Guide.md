@@ -43,7 +43,7 @@ $ curl -XPUT 'http://localhost:9200/metric' -d '{
     }
   },
   "settings": {
-    "number_of_replicas": 1,
+    "number_of_replicas": 0,
     "number_of_shards": 5
   }
 }'
