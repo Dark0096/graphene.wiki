@@ -7,6 +7,7 @@ We will set up the environment for developing Graphene application in the follow
 
 1. Infrastructure settings
 2. Run application at Intellij
+3. Test
 
 # 1. Infrastructure settings
 
@@ -86,3 +87,13 @@ _Note that it is recommended that you allocate enough memory for the Docker engi
 Graphene project was composed by Spring framework and Gradle tools.  
 The main entry point is two parts which are graphene reader and writer.  
 
+
+# 3. Test
+
+- Send metric to Graphene writer.
+
+```console
+$ echo "foo.bar 1 `date +%s`" | nc localhost 2003
+```
+
+- Go to the Grafana datasource
