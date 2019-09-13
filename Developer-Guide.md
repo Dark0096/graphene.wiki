@@ -79,7 +79,10 @@ $ CREATE TABLE metric.metric (
   compression={'sstable_compression': 'LZ4Compressor'};
 ```
 
-Note that:
-_It is recommended that you allocate enough memory for the Docker engine._
+_Note that it is recommended that you allocate enough memory for the Docker engine._
 
 # 2. Run application at Intellij
+
+Graphene project was composed by Spring framework and Gradle tools.
+The main entry point is two parts which are graphene reader and writer.
+
