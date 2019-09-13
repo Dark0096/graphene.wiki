@@ -48,10 +48,11 @@ curl -XPUT 'http://localhost:9200/metric' -d '{
 
 Third, Create Cassandra keyspace and table for metric data.
 
-`$ docker exec -it cassandra /bin/bash`  
-`$ cqlsh`  
-`$ CREATE KEYSPACE metric WITH replication = {'class': 'NetworkTopologyStrategy', 'ap-northeast-2': '1'} AND durable_writes = true;`  
-`$ CREATE TABLE metric.metric (
+```console
+$ docker exec -it cassandra /bin/bash
+$ cqlsh  
+$ CREATE KEYSPACE metric WITH replication = {'class': 'NetworkTopologyStrategy', 'ap-northeast-2': '1'} AND durable_writes = true;
+$ CREATE TABLE metric.metric (
   period int,
   rollup int,
   tenant text,
@@ -73,6 +74,7 @@ Third, Create Cassandra keyspace and table for metric data.
   speculative_retry='NONE' AND
   memtable_flush_period_in_ms=0 AND
   compaction = {'sstable_size_in_mb': '640', 'class': 'org.apache.cassandra.db.compaction.LeveledCompactionStrategy'} AND
-  compression={'sstable_compression': 'LZ4Compressor'};`  
+  compression={'sstable_compression': 'LZ4Compressor'};
+```
 
 # 2. Run application at Intellij
