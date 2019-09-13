@@ -48,10 +48,10 @@ curl -XPUT 'http://localhost:9200/metric' -d '{
 
 Third, Create Cassandra keyspace and table for metric data.
 
-`$ docker exec -it cassandra /bin/bash
-$ cqlsh
-$ CREATE KEYSPACE metric WITH replication = {'class': 'NetworkTopologyStrategy', 'ap-northeast-2': '1'} AND durable_writes = true;
-$ CREATE TABLE metric.metric (
+`$ docker exec -it cassandra /bin/bash`
+`$ cqlsh`
+`$ CREATE KEYSPACE metric WITH replication = {'class': 'NetworkTopologyStrategy', 'ap-northeast-2': '1'} AND durable_writes = true;`
+`$ CREATE TABLE metric.metric (
   period int,
   rollup int,
   tenant text,
