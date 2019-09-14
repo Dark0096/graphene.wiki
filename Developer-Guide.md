@@ -86,7 +86,7 @@ _Note that it is recommended that you allocate enough memory for the Docker engi
 
 Graphene project was composed by Spring framework and Gradle build tools.  
 The main entry point is two parts which are graphene reader and writer.  
-Project settings are easy using by intellij.   
+Project settings are easy using by [Intellij](https://www.jetbrains.com/idea/).   
 Please refer to below links:  
 [Intellij with spring framework](https://spring.io/guides/gs/intellij-idea)
 
