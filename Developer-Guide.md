@@ -92,11 +92,15 @@ Please refer to below links:
 
 # 3. Test
 
-- Send metric to Graphene writer.
+If you ran Graphene reader and writer at IDE tools, you are ready to test.
+
+1. Send metric to Graphene writer.
 
 ```console
 $ echo "foo.bar 1 `date +%s`" | nc localhost 2003
 ```
 
-- Go to the Grafana datasource setting screen ( Please use browser access mode )
+2. Go to the Grafana Datasource setting screen ( Please use browser access mode )
 ![Datasource Settings Image](https://github.com/Dark0096/graphene/blob/master/docs/image/Datasource%20Settings.png)
+
+3. You can check the metric you sent.
