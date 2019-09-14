@@ -9,6 +9,10 @@ We will set up the environment for developing Graphene application in the follow
 2. Run application at Intellij
 3. Test
 
+# Prerequisites
+
+- JDK 1.8
+
 # 1. Infrastructure settings
 
 First, Set up the infrastructure for developing and testing:
