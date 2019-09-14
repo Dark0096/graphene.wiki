@@ -101,6 +101,6 @@ $ echo "foo.bar 1 `date +%s`" | nc localhost 2003
 ```
 
 2. Go to the Grafana Datasource setting screen ( Please use browser access mode )
-![Datasource Settings Image](https://github.com/Dark0096/graphene/blob/master/docs/image/Graphite%20Datasource%20Settings.png)
+<img src="https://github.com/Dark0096/graphene/blob/master/docs/image/Graphite%20Datasource%20Settings.png" width="200" height="400" />
 
 3. You can check the metric you sent.
